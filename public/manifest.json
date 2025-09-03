@@ -1,0 +1,65 @@
+{
+  "short_name": "Holographic Shop",
+  "name": "Holographic E-Commerce",
+  "description": "Immersive 3D shopping experience with gesture controls",
+  "icons": [
+    {
+      "src": "/images/logo-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/images/logo-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#050512",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#00F3FF",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Shop Products",
+      "short_name": "Shop",
+      "description": "Browse our 3D product catalog",
+      "url": "/products",
+      "icons": [
+        {
+          "src": "/images/shop-icon.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "My Cart",
+      "short_name": "Cart",
+      "description": "View your shopping cart",
+      "url": "/cart",
+      "icons": [
+        {
+          "src": "/images/cart-icon.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "categories": ["shopping", "ecommerce", "3d"],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/images/screenshot-2.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}

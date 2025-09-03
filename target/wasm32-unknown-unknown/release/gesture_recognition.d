@@ -1,0 +1,1 @@
+/home/kali/E\ COMMERCE\ PART\ 2/holographic-ecommerce/target/wasm32-unknown-unknown/release/gesture_recognition.wasm: /home/kali/E\ COMMERCE\ PART\ 2/holographic-ecommerce/wasm/gesture-recognition/src/lib.rs
