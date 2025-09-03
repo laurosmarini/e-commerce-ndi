@@ -1,8 +1,8 @@
-# GEMINI E-Commerce - Neobrutalist Design 🚀
+# NoDaysIdle E-Commerce - Neobrutalist Design 🚀
 
 A fully functional, colorful neobrutalist e-commerce application with modern UX/UI, complete shopping cart functionality, and professional-grade accessibility compliance.
 
-![GEMINI Store](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
+![Store](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 ![Accessibility](https://img.shields.io/badge/WCAG%202.1-AA%20Compliant-blue)
 ![Mobile First](https://img.shields.io/badge/Design-Mobile%20First-orange)
 
